@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is Home page</h1>
+
+    <a href="./index.html">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./profile.html">Profile</a>
+    <hr>
+    <a href="https;//wa.me/923142931237"><h1>Whatsapp</h1></a><br />
+    <a href="mailto:info12ayyan@gmail.com"><h2>Email</h2></a>
+    <a href="tell:03312333960"><h2>Call</h2></a><br />
+    <h1>This is About page</h1>
+    
+    <a href="./index.html">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./profile.html">Profile</a>
+    <hr>
+
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sunt, dolorem esse suscipit adipisci rerum eveniet quasi doloribus quis accusantium, inventore ullam non temporibus. Quidem, enim deserunt in ratione perspiciatis cum?
+    </p><h1>This is Profile page</h1>
+
+    
+    <a href="./index.html">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./profile.html">Profile</a>
+
+</body>
+</html>
